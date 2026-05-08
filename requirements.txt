@@ -1,0 +1,5 @@
+fastapi
+mcp
+uvicorn[standard]
+httpx
+python-dotenv
