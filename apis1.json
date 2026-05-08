@@ -1,0 +1,184 @@
+[
+  {
+    "name": "openweathermap",
+    "description": "Get current weather and forecasts by city name or coordinates",
+    "category": "weather",
+    "base_url": "https://api.openweathermap.org",
+    "auth_type": "api_key",
+    "auth_param": "appid",
+    "endpoints": [
+      {
+        "name": "current_weather",
+        "path": "/data/2.5/weather",
+        "method": "GET",
+        "description": "Get current weather for a city",
+        "params": ["q", "units", "appid"]
+      },
+      {
+        "name": "forecast",
+        "path": "/data/2.5/forecast",
+        "method": "GET",
+        "description": "Get 5-day weather forecast",
+        "params": ["q", "units", "appid"]
+      }
+    ]
+  },
+  {
+    "name": "restcountries",
+    "description": "Get information about countries - population, languages, currencies, flags",
+    "category": "geography",
+    "base_url": "https://restcountries.com",
+    "auth_type": "none",
+    "endpoints": [
+      {
+        "name": "by_name",
+        "path": "/v3.1/name/{name}",
+        "method": "GET",
+        "description": "Get country info by name",
+        "params": ["name"]
+      },
+      {
+        "name": "all_countries",
+        "path": "/v3.1/all",
+        "method": "GET",
+        "description": "Get all countries",
+        "params": []
+      }
+    ]
+  },
+  {
+    "name": "quotable",
+    "description": "Get random inspirational and famous quotes",
+    "category": "fun",
+    "base_url": "https://api.quotable.io",
+    "auth_type": "none",
+    "endpoints": [
+      {
+        "name": "random_quote",
+        "path": "/random",
+        "method": "GET",
+        "description": "Get a random quote",
+        "params": ["tags", "maxLength"]
+      },
+      {
+        "name": "search_quotes",
+        "path": "/search/quotes",
+        "method": "GET",
+        "description": "Search quotes by keyword",
+        "params": ["query"]
+      }
+    ]
+  },
+  {
+    "name": "catfacts",
+    "description": "Get random fun facts about cats",
+    "category": "fun",
+    "base_url": "https://catfact.ninja",
+    "auth_type": "none",
+    "endpoints": [
+      {
+        "name": "random_fact",
+        "path": "/fact",
+        "method": "GET",
+        "description": "Get a random cat fact",
+        "params": []
+      }
+    ]
+  },
+  {
+    "name": "ipapi",
+    "description": "Get geolocation info from an IP address - country, city, timezone, ISP",
+    "category": "utilities",
+    "base_url": "https://ipapi.co",
+    "auth_type": "none",
+    "endpoints": [
+      {
+        "name": "ip_info",
+        "path": "/{ip}/json/",
+        "method": "GET",
+        "description": "Get location info for an IP address",
+        "params": ["ip"]
+      }
+    ]
+  },
+  {
+    "name": "numbers_api",
+    "description": "Get interesting facts about numbers - math, trivia, dates",
+    "category": "fun",
+    "base_url": "http://numbersapi.com",
+    "auth_type": "none",
+    "endpoints": [
+      {
+        "name": "number_fact",
+        "path": "/{number}",
+        "method": "GET",
+        "description": "Get a fact about a number",
+        "params": ["number", "type"]
+      }
+    ]
+  },
+  {
+    "name": "open_library",
+    "description": "Search books, authors, and get book details from Open Library",
+    "category": "books",
+    "base_url": "https://openlibrary.org",
+    "auth_type": "none",
+    "endpoints": [
+      {
+        "name": "search_books",
+        "path": "/search.json",
+        "method": "GET",
+        "description": "Search for books by title or author",
+        "params": ["q", "title", "author", "limit"]
+      }
+    ]
+  },
+  {
+    "name": "agify",
+    "description": "Predict the age of a person based on their first name",
+    "category": "fun",
+    "base_url": "https://api.agify.io",
+    "auth_type": "none",
+    "endpoints": [
+      {
+        "name": "predict_age",
+        "path": "/",
+        "method": "GET",
+        "description": "Predict age from a name",
+        "params": ["name"]
+      }
+    ]
+  },
+  {
+    "name": "nationalize",
+    "description": "Predict the nationality of a person based on their name",
+    "category": "fun",
+    "base_url": "https://api.nationalize.io",
+    "auth_type": "none",
+    "endpoints": [
+      {
+        "name": "predict_nationality",
+        "path": "/",
+        "method": "GET",
+        "description": "Predict nationality from a name",
+        "params": ["name"]
+      }
+    ]
+  },
+  {
+    "name": "jokeapi",
+    "description": "Get programming, general, and other jokes in various formats",
+    "category": "fun",
+    "base_url": "https://v2.jokeapi.dev",
+    "auth_type": "none",
+    "endpoints": [
+      {
+        "name": "random_joke",
+        "path": "/joke/{category}",
+        "method": "GET",
+        "description": "Get a random joke by category (Any, Programming, Misc, Dark, Pun)",
+        "params": ["category", "type", "safe-mode"]
+      }
+    ]
+  }
+]
